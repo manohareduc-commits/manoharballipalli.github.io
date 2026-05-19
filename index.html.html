@@ -1,0 +1,1063 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Manohar Ballipalli | Construction Engineer</title>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --navy: #0A1628;
+  --navy2: #112240;
+  --navy3: #1E3A5F;
+  --amber: #F59E0B;
+  --amber2: #FBBF24;
+  --teal: #0EA5E9;
+  --teal2: #38BDF8;
+  --green: #10B981;
+  --purple: #8B5CF6;
+  --red: #EF4444;
+  --white: #FFFFFF;
+  --offwhite: #F8FAFF;
+  --grey: #64748B;
+  --lightgrey: #E2E8F0;
+  --text: #1E293B;
+}
+
+* { margin:0; padding:0; box-sizing:border-box; scroll-behavior:smooth; }
+
+body { font-family:'Inter',sans-serif; background:var(--offwhite); color:var(--text); }
+
+/* ── SCROLLBAR ── */
+::-webkit-scrollbar { width:6px; }
+::-webkit-scrollbar-track { background:var(--navy); }
+::-webkit-scrollbar-thumb { background:var(--amber); border-radius:3px; }
+
+/* ── NAVBAR ── */
+nav {
+  position:fixed; top:0; left:0; right:0; z-index:1000;
+  background:rgba(10,22,40,0.95);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid rgba(245,158,11,0.2);
+  padding:0 40px;
+  display:flex; align-items:center; justify-content:space-between;
+  height:60px;
+}
+
+.nav-logo {
+  font-family:'Oswald',sans-serif;
+  font-size:18px; font-weight:700;
+  color:var(--white);
+  letter-spacing:0.1em;
+}
+.nav-logo span { color:var(--amber); }
+
+.nav-links { display:flex; gap:6px; list-style:none; }
+.nav-links a {
+  font-size:12px; font-weight:500;
+  color:#94A3B8;
+  text-decoration:none;
+  padding:6px 14px;
+  border-radius:4px;
+  letter-spacing:0.05em;
+  text-transform:uppercase;
+  transition:all 0.2s;
+}
+.nav-links a:hover { background:rgba(245,158,11,0.15); color:var(--amber); }
+
+/* ── HERO ── */
+#hero {
+  min-height:100vh;
+  background:linear-gradient(135deg, #0A1628 0%, #112240 40%, #1a1040 70%, #0A1628 100%);
+  display:flex; align-items:center;
+  position:relative; overflow:hidden;
+  padding-top:60px;
+}
+
+.hero-bg-circles {
+  position:absolute; inset:0; pointer-events:none;
+}
+.circle {
+  position:absolute; border-radius:50%;
+  animation:float 8s ease-in-out infinite;
+}
+.c1 { width:400px;height:400px;background:radial-gradient(circle,rgba(245,158,11,0.08),transparent 70%);top:-100px;right:-100px;animation-delay:0s; }
+.c2 { width:300px;height:300px;background:radial-gradient(circle,rgba(14,165,233,0.08),transparent 70%);bottom:-50px;left:-50px;animation-delay:3s; }
+.c3 { width:200px;height:200px;background:radial-gradient(circle,rgba(139,92,246,0.06),transparent 70%);top:50%;left:30%;animation-delay:5s; }
+
+@keyframes float {
+  0%,100%{transform:translateY(0) scale(1);}
+  50%{transform:translateY(-20px) scale(1.05);}
+}
+
+.hero-content {
+  max-width:1200px; margin:0 auto; padding:80px 60px;
+  display:grid; grid-template-columns:1fr auto; gap:60px; align-items:center;
+  position:relative; z-index:1; width:100%;
+}
+
+.hero-tag {
+  font-family:'Space Mono',monospace;
+  font-size:11px; letter-spacing:0.3em;
+  color:var(--amber); text-transform:uppercase;
+  margin-bottom:20px;
+  display:flex; align-items:center; gap:10px;
+}
+.hero-tag::before { content:''; width:30px; height:1px; background:var(--amber); }
+
+.hero-name {
+  font-family:'Oswald',sans-serif;
+  font-size:72px; font-weight:700;
+  line-height:1; letter-spacing:0.02em;
+  color:var(--white); margin-bottom:12px;
+}
+.hero-name .highlight { color:var(--amber); }
+
+.hero-subtitle {
+  font-size:18px; color:#94A3B8;
+  font-weight:300; letter-spacing:0.05em;
+  margin-bottom:32px; line-height:1.6;
+}
+
+.hero-pills { display:flex; flex-wrap:wrap; gap:10px; margin-bottom:36px; }
+.pill {
+  padding:6px 16px; border-radius:100px;
+  font-size:12px; font-weight:500;
+  letter-spacing:0.05em;
+}
+.pill-amber { background:rgba(245,158,11,0.15); color:var(--amber); border:1px solid rgba(245,158,11,0.3); }
+.pill-teal  { background:rgba(14,165,233,0.15); color:var(--teal2); border:1px solid rgba(14,165,233,0.3); }
+.pill-green { background:rgba(16,185,129,0.15); color:#34D399; border:1px solid rgba(16,185,129,0.3); }
+.pill-purple{ background:rgba(139,92,246,0.15); color:#A78BFA; border:1px solid rgba(139,92,246,0.3); }
+
+.hero-contacts { display:flex; flex-wrap:wrap; gap:20px; }
+.hc {
+  display:flex; align-items:center; gap:8px;
+  font-size:13px; color:#64748B;
+  text-decoration:none; transition:color 0.2s;
+}
+.hc:hover { color:var(--amber); }
+.hc-dot { width:6px;height:6px;background:var(--amber);border-radius:50%; }
+
+.hero-stats-panel {
+  display:flex; flex-direction:column; gap:0;
+  background:rgba(255,255,255,0.03);
+  border:1px solid rgba(255,255,255,0.08);
+  border-radius:12px; overflow:hidden;
+  min-width:180px;
+}
+.hstat {
+  padding:22px 28px; text-align:center;
+  border-bottom:1px solid rgba(255,255,255,0.06);
+  transition:background 0.2s;
+}
+.hstat:last-child { border-bottom:none; }
+.hstat:hover { background:rgba(245,158,11,0.05); }
+.hstat-num {
+  font-family:'Oswald',sans-serif;
+  font-size:36px; font-weight:700;
+  display:block; line-height:1;
+}
+.hstat-label { font-size:11px; color:#475569; text-transform:uppercase; letter-spacing:0.1em; margin-top:4px; }
+.s-amber { color:var(--amber); }
+.s-teal  { color:var(--teal2); }
+.s-green { color:#34D399; }
+.s-purple{ color:#A78BFA; }
+
+.hero-cta { display:flex; gap:14px; margin-top:36px; }
+.btn {
+  padding:12px 28px; border-radius:6px;
+  font-size:13px; font-weight:600;
+  letter-spacing:0.08em; text-transform:uppercase;
+  text-decoration:none; cursor:pointer;
+  transition:all 0.2s; border:none;
+  display:inline-block;
+}
+.btn-primary { background:var(--amber); color:var(--navy); }
+.btn-primary:hover { background:var(--amber2); transform:translateY(-2px); box-shadow:0 8px 24px rgba(245,158,11,0.3); }
+.btn-outline { background:transparent; color:var(--white); border:1px solid rgba(255,255,255,0.2); }
+.btn-outline:hover { border-color:var(--amber); color:var(--amber); }
+
+/* ── SECTIONS ── */
+.section { padding:80px 0; }
+.section-alt { background:var(--white); }
+
+.container { max-width:1200px; margin:0 auto; padding:0 60px; }
+
+.sec-header { text-align:center; margin-bottom:56px; }
+.sec-tag {
+  font-family:'Space Mono',monospace;
+  font-size:11px; letter-spacing:0.25em;
+  color:var(--amber); text-transform:uppercase;
+  margin-bottom:12px;
+}
+.sec-title {
+  font-family:'Oswald',sans-serif;
+  font-size:42px; font-weight:700;
+  color:var(--navy); letter-spacing:0.03em;
+}
+.sec-line {
+  width:60px; height:3px;
+  background:linear-gradient(90deg,var(--amber),var(--teal));
+  margin:16px auto 0; border-radius:2px;
+}
+
+/* ── ABOUT ── */
+#about { background:var(--white); }
+
+.about-grid { display:grid; grid-template-columns:1.2fr 1fr; gap:60px; align-items:start; }
+
+.about-text p { font-size:15px; line-height:1.85; color:#475569; margin-bottom:16px; }
+.about-text strong { color:var(--navy); font-weight:600; }
+
+.about-badges { display:flex; flex-wrap:wrap; gap:8px; margin-top:24px; }
+.about-badge {
+  font-size:12px; padding:6px 14px;
+  border-radius:4px; font-weight:500;
+}
+.ab-1 { background:#FEF3C7; color:#92400E; }
+.ab-2 { background:#DBEAFE; color:#1E40AF; }
+.ab-3 { background:#D1FAE5; color:#065F46; }
+.ab-4 { background:#EDE9FE; color:#4C1D95; }
+.ab-5 { background:#FEE2E2; color:#991B1B; }
+
+.about-card {
+  background:linear-gradient(135deg,var(--navy),var(--navy3));
+  border-radius:16px; padding:36px;
+  color:var(--white);
+}
+.about-card-title {
+  font-family:'Oswald',sans-serif;
+  font-size:14px; letter-spacing:0.15em;
+  color:var(--amber); text-transform:uppercase;
+  margin-bottom:20px;
+}
+.comp-item {
+  display:flex; gap:12px; align-items:flex-start;
+  margin-bottom:12px; font-size:13px;
+  color:#94A3B8; line-height:1.5;
+}
+.comp-icon { color:var(--amber); margin-top:2px; flex-shrink:0; font-size:14px; }
+
+/* ── EXPERIENCE ── */
+#experience { background:var(--offwhite); }
+
+.exp-company-header {
+  background:linear-gradient(135deg,var(--navy),#1a2744);
+  border-radius:16px; padding:32px 40px;
+  display:flex; justify-content:space-between; align-items:center;
+  margin-bottom:28px; flex-wrap:wrap; gap:16px;
+}
+.exp-company-name {
+  font-family:'Oswald',sans-serif;
+  font-size:28px; color:var(--white); font-weight:700;
+}
+.exp-promo {
+  background:rgba(245,158,11,0.15);
+  border:1px solid rgba(245,158,11,0.3);
+  color:var(--amber);
+  font-size:12px; padding:8px 18px;
+  border-radius:100px; font-weight:600;
+  letter-spacing:0.05em;
+}
+.exp-location { font-size:13px; color:#64748B; margin-top:4px; }
+
+.proj-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+
+.proj-card {
+  border-radius:12px; overflow:hidden;
+  border:1px solid var(--lightgrey);
+  transition:transform 0.2s, box-shadow 0.2s;
+  background:var(--white);
+}
+.proj-card:hover { transform:translateY(-4px); box-shadow:0 16px 40px rgba(0,0,0,0.1); }
+
+.pc-header { padding:20px 22px 16px; }
+.pc-num {
+  font-family:'Space Mono',monospace;
+  font-size:10px; letter-spacing:0.2em;
+  text-transform:uppercase; margin-bottom:8px;
+}
+.pc-title {
+  font-family:'Oswald',sans-serif;
+  font-size:17px; font-weight:600;
+  color:var(--white); line-height:1.3;
+}
+.pc-value {
+  font-family:'Oswald',sans-serif;
+  font-size:26px; font-weight:700;
+  margin-top:10px;
+}
+.pc-period {
+  font-size:11px; opacity:0.7;
+  font-family:'Space Mono',monospace;
+  margin-top:4px;
+}
+
+.pc-1 .pc-header { background:linear-gradient(135deg,#1a3a5c,#0d2137); }
+.pc-1 .pc-num  { color:rgba(245,158,11,0.7); }
+.pc-1 .pc-value { color:var(--amber); }
+
+.pc-2 .pc-header { background:linear-gradient(135deg,#0e3a2f,#052018); }
+.pc-2 .pc-num  { color:rgba(52,211,153,0.7); }
+.pc-2 .pc-value { color:#34D399; }
+
+.pc-3 .pc-header { background:linear-gradient(135deg,#2d1b69,#1a0f40); }
+.pc-3 .pc-num  { color:rgba(167,139,250,0.7); }
+.pc-3 .pc-value { color:#A78BFA; }
+
+.pc-body { padding:18px 22px 22px; }
+.pc-list { list-style:none; }
+.pc-list li {
+  font-size:12.5px; color:#475569;
+  padding:5px 0 5px 16px;
+  border-bottom:1px solid #F1F5F9;
+  position:relative; line-height:1.5;
+}
+.pc-list li:last-child { border-bottom:none; }
+.pc-list li::before { content:'▸'; position:absolute; left:0; color:var(--amber); font-size:9px; top:7px; }
+.pc-tech {
+  display:inline-block;
+  background:#FEF3C7; color:#92400E;
+  font-size:10px; padding:2px 8px;
+  border-radius:100px; margin-top:8px;
+  font-weight:600; letter-spacing:0.05em;
+}
+
+/* ── ACADEMIC PROJECTS ── */
+#projects { background:var(--white); }
+
+.ap-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+
+.ap-card {
+  border-radius:12px; overflow:hidden;
+  border:1px solid var(--lightgrey);
+  background:var(--white);
+  transition:transform 0.2s, box-shadow 0.2s;
+}
+.ap-card:hover { transform:translateY(-4px); box-shadow:0 16px 40px rgba(0,0,0,0.08); }
+
+.ap-band { height:6px; }
+.ap-band-amber { background:linear-gradient(90deg,var(--amber),#FCD34D); }
+.ap-band-teal  { background:linear-gradient(90deg,var(--teal),#818CF8); }
+.ap-band-green { background:linear-gradient(90deg,var(--green),var(--teal)); }
+.ap-band-purple{ background:linear-gradient(90deg,var(--purple),#EC4899); }
+.ap-band-navy  { background:linear-gradient(90deg,var(--navy3),var(--navy)); }
+.ap-band-red   { background:linear-gradient(90deg,#F97316,var(--red)); }
+
+.ap-body { padding:22px; }
+.ap-school {
+  font-family:'Space Mono',monospace;
+  font-size:10px; color:var(--grey);
+  letter-spacing:0.12em; text-transform:uppercase;
+  margin-bottom:8px;
+}
+.ap-title {
+  font-family:'Oswald',sans-serif;
+  font-size:17px; font-weight:600;
+  color:var(--navy); margin-bottom:6px; line-height:1.3;
+}
+.ap-sub { font-size:12px; color:var(--amber); font-weight:600; margin-bottom:12px; }
+.ap-desc { font-size:13px; color:#475569; line-height:1.7; margin-bottom:14px; }
+.ap-tags { display:flex; flex-wrap:wrap; gap:6px; }
+.ap-tag {
+  font-size:10px; padding:3px 10px;
+  border-radius:100px; font-weight:500;
+}
+.t-amber  { background:#FEF3C7;color:#92400E; }
+.t-teal   { background:#E0F2FE;color:#075985; }
+.t-green  { background:#D1FAE5;color:#065F46; }
+.t-purple { background:#EDE9FE;color:#4C1D95; }
+.t-navy   { background:#DBEAFE;color:#1E40AF; }
+
+/* ── INTERNSHIPS ── */
+#internships { background:var(--offwhite); }
+
+.int-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+
+.int-card {
+  border-radius:12px; padding:28px;
+  position:relative; overflow:hidden;
+  transition:transform 0.2s;
+}
+.int-card:hover { transform:translateY(-4px); }
+.int-card::before {
+  content:'';
+  position:absolute; bottom:-20px; right:-20px;
+  width:100px; height:100px; border-radius:50%;
+  opacity:0.15;
+}
+.int-1 { background:linear-gradient(135deg,#0d2137,#1a3a5c); }
+.int-1::before { background:var(--teal); }
+.int-2 { background:linear-gradient(135deg,#0a2015,#0e3a2f); }
+.int-2::before { background:var(--green); }
+.int-3 { background:linear-gradient(135deg,#1a0f40,#2d1b69); }
+.int-3::before { background:var(--purple); }
+
+.int-icon { font-size:32px; margin-bottom:14px; }
+.int-org { font-family:'Space Mono',monospace; font-size:10px; letter-spacing:0.15em; margin-bottom:8px; }
+.int-1 .int-org { color:var(--teal2); }
+.int-2 .int-org { color:#34D399; }
+.int-3 .int-org { color:#A78BFA; }
+.int-title { font-family:'Oswald',sans-serif; font-size:18px; font-weight:600; color:var(--white); margin-bottom:6px; line-height:1.3; }
+.int-period { font-size:12px; color:#475569; margin-bottom:16px; }
+.int-budget {
+  font-family:'Oswald',sans-serif;
+  font-size:22px; font-weight:700; margin-bottom:16px;
+}
+.int-1 .int-budget { color:var(--teal2); }
+.int-2 .int-budget { color:#34D399; }
+.int-3 .int-budget { color:#A78BFA; }
+.int-list { list-style:none; }
+.int-list li { font-size:12.5px; color:#94A3B8; padding:4px 0 4px 14px; position:relative; line-height:1.5; }
+.int-list li::before { content:'→'; position:absolute; left:0; font-size:10px; top:5px; }
+.int-1 .int-list li::before { color:var(--teal2); }
+.int-2 .int-list li::before { color:#34D399; }
+.int-3 .int-list li::before { color:#A78BFA; }
+
+/* ── SKILLS ── */
+#skills { background:var(--white); }
+
+.skills-layout { display:grid; grid-template-columns:1fr 1fr 1fr; gap:28px; }
+
+.skill-col-header {
+  font-family:'Oswald',sans-serif;
+  font-size:16px; font-weight:600;
+  text-transform:uppercase; letter-spacing:0.08em;
+  margin-bottom:16px;
+  padding-bottom:10px;
+  border-bottom:2px solid;
+  display:flex; align-items:center; gap:10px;
+}
+.sch-amber { color:var(--amber); border-color:var(--amber); }
+.sch-teal  { color:var(--teal); border-color:var(--teal); }
+.sch-purple{ color:var(--purple); border-color:var(--purple); }
+
+.skill-chips { display:flex; flex-wrap:wrap; gap:8px; }
+.chip {
+  font-size:12px; padding:6px 14px;
+  border-radius:6px; font-weight:500;
+  transition:transform 0.15s;
+}
+.chip:hover { transform:scale(1.05); }
+.ch-dark { background:var(--navy); color:var(--white); }
+.ch-amber { background:var(--amber); color:var(--navy); font-weight:700; font-family:'Space Mono',monospace; font-size:11px; }
+.ch-teal  { background:var(--teal); color:var(--white); font-weight:700; font-family:'Space Mono',monospace; font-size:11px; }
+.ch-light { background:var(--lightgrey); color:#475569; }
+.ch-green { background:#D1FAE5; color:#065F46; }
+.ch-purple{ background:#EDE9FE; color:#4C1D95; }
+
+/* ── EDUCATION ── */
+#education { background:linear-gradient(135deg,var(--navy) 0%,#1a2744 50%,#0d1b3e 100%); }
+
+#education .sec-title { color:var(--white); }
+
+.edu-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+
+.edu-card {
+  border-radius:12px; overflow:hidden;
+  border:1px solid rgba(255,255,255,0.08);
+  transition:transform 0.2s, box-shadow 0.2s;
+}
+.edu-card:hover { transform:translateY(-4px); box-shadow:0 16px 40px rgba(0,0,0,0.3); }
+
+.edu-header { padding:24px; }
+.ec-1 .edu-header { background:linear-gradient(135deg,#1a3a5c,#0d2137); }
+.ec-2 .edu-header { background:linear-gradient(135deg,#1a3314,#0a1f0a); }
+.ec-3 .edu-header { background:linear-gradient(135deg,#2d1b69,#1a0f40); }
+
+.edu-year { font-family:'Space Mono',monospace; font-size:11px; letter-spacing:0.1em; margin-bottom:10px; }
+.ec-1 .edu-year { color:var(--amber); }
+.ec-2 .edu-year { color:#34D399; }
+.ec-3 .edu-year { color:#A78BFA; }
+
+.edu-degree { font-family:'Oswald',sans-serif; font-size:20px; font-weight:700; color:var(--white); margin-bottom:6px; line-height:1.2; }
+.edu-field { font-size:13px; margin-bottom:10px; }
+.ec-1 .edu-field { color:var(--amber); }
+.ec-2 .edu-field { color:#34D399; }
+.ec-3 .edu-field { color:#A78BFA; }
+.edu-school { font-size:12px; color:#475569; line-height:1.5; }
+
+.edu-body { background:rgba(0,0,0,0.3); padding:20px 24px; }
+.edu-gpa { font-family:'Oswald',sans-serif; font-size:38px; font-weight:700; line-height:1; }
+.ec-1 .edu-gpa { color:var(--amber); }
+.edu-gpa-sub { font-size:11px; color:#475569; margin-top:2px; margin-bottom:14px; }
+.edu-bullets { list-style:none; }
+.edu-bullets li { font-size:12px; color:#64748B; padding:3px 0 3px 14px; position:relative; }
+.edu-bullets li::before { content:'✦'; position:absolute; left:0; font-size:8px; top:5px; }
+.ec-1 .edu-bullets li::before { color:var(--amber); }
+.ec-2 .edu-bullets li::before { color:#34D399; }
+.ec-3 .edu-bullets li::before { color:#A78BFA; }
+
+/* ── CONTACT ── */
+#contact { background:var(--offwhite); }
+
+.contact-grid { display:grid; grid-template-columns:1fr 1fr; gap:48px; align-items:start; }
+
+.contact-info-title { font-family:'Oswald',sans-serif; font-size:32px; font-weight:700; color:var(--navy); margin-bottom:8px; }
+.contact-info-sub { font-size:15px; color:#475569; margin-bottom:32px; line-height:1.7; }
+
+.contact-items { display:flex; flex-direction:column; gap:16px; }
+.ci {
+  display:flex; align-items:center; gap:16px;
+  padding:16px 20px; border-radius:10px;
+  background:var(--white);
+  border:1px solid var(--lightgrey);
+  text-decoration:none;
+  transition:all 0.2s;
+}
+.ci:hover { border-color:var(--amber); box-shadow:0 4px 16px rgba(245,158,11,0.1); }
+.ci-icon {
+  width:40px; height:40px; border-radius:8px;
+  display:flex; align-items:center; justify-content:center;
+  font-size:18px; flex-shrink:0;
+}
+.ci-amber { background:rgba(245,158,11,0.15); }
+.ci-teal  { background:rgba(14,165,233,0.15); }
+.ci-green { background:rgba(16,185,129,0.15); }
+.ci-purple{ background:rgba(139,92,246,0.15); }
+.ci-label { font-size:11px; color:#94A3B8; text-transform:uppercase; letter-spacing:0.08em; }
+.ci-value { font-size:14px; color:var(--navy); font-weight:600; margin-top:1px; }
+
+.open-to-work {
+  background:linear-gradient(135deg,var(--navy),var(--navy3));
+  border-radius:16px; padding:36px;
+  color:var(--white);
+}
+.otw-badge {
+  display:inline-flex; align-items:center; gap:8px;
+  background:rgba(16,185,129,0.15);
+  border:1px solid rgba(16,185,129,0.3);
+  color:#34D399;
+  padding:8px 16px; border-radius:100px;
+  font-size:12px; font-weight:600;
+  margin-bottom:20px; letter-spacing:0.05em;
+}
+.otw-dot { width:8px; height:8px; background:#34D399; border-radius:50%; animation:pulse 2s infinite; }
+@keyframes pulse { 0%,100%{opacity:1;} 50%{opacity:0.4;} }
+.otw-title { font-family:'Oswald',sans-serif; font-size:24px; margin-bottom:12px; }
+.otw-text { font-size:14px; color:#64748B; line-height:1.7; margin-bottom:20px; }
+.otw-roles { display:flex; flex-wrap:wrap; gap:8px; }
+.otw-role {
+  font-size:12px; padding:6px 14px;
+  border-radius:6px;
+  background:rgba(245,158,11,0.1);
+  border:1px solid rgba(245,158,11,0.2);
+  color:var(--amber);
+}
+
+/* ── FOOTER ── */
+footer {
+  background:var(--navy);
+  padding:32px 60px;
+  text-align:center;
+  border-top:1px solid rgba(245,158,11,0.2);
+}
+.footer-name { font-family:'Oswald',sans-serif; font-size:20px; color:var(--white); font-weight:600; }
+.footer-name span { color:var(--amber); }
+.footer-text { font-size:12px; color:#475569; margin-top:8px; }
+.footer-text a { color:var(--amber); text-decoration:none; }
+
+/* ── RESPONSIVE ── */
+@media(max-width:1024px){
+  .hero-content { grid-template-columns:1fr; }
+  .hero-stats-panel { flex-direction:row; flex-wrap:wrap; min-width:unset; }
+  .hstat { flex:1; min-width:120px; }
+  .proj-grid,.ap-grid,.int-grid,.edu-grid { grid-template-columns:1fr 1fr; }
+  .skills-layout { grid-template-columns:1fr 1fr; }
+  .about-grid,.contact-grid { grid-template-columns:1fr; }
+}
+@media(max-width:768px){
+  .container { padding:0 24px; }
+  nav { padding:0 24px; }
+  .nav-links { display:none; }
+  .hero-content { padding:60px 24px; }
+  .hero-name { font-size:48px; }
+  .proj-grid,.ap-grid,.int-grid,.edu-grid,.skills-layout { grid-template-columns:1fr; }
+}
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <div class="nav-logo">MB<span>.</span></div>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#internships">Internships</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg-circles">
+    <div class="circle c1"></div>
+    <div class="circle c2"></div>
+    <div class="circle c3"></div>
+  </div>
+  <div class="hero-content">
+    <div>
+      <div class="hero-tag">Construction Engineering Portfolio</div>
+      <h1 class="hero-name">MANOHAR<br><span class="highlight">BALLIPALLI</span></h1>
+      <p class="hero-subtitle">Project Engineer &nbsp;·&nbsp; MS Construction Engineering Management<br>The Catholic University of America &nbsp;·&nbsp; GPA 3.65 &nbsp;·&nbsp; May 2026</p>
+      <div class="hero-pills">
+        <span class="pill pill-amber">QA/QC</span>
+        <span class="pill pill-teal">Primavera P6</span>
+        <span class="pill pill-green">MIVAN Formwork</span>
+        <span class="pill pill-purple">MS Project</span>
+        <span class="pill pill-amber">High-Rise Construction</span>
+        <span class="pill pill-teal">Cost Estimating</span>
+        <span class="pill pill-green">Scheduling</span>
+        <span class="pill pill-purple">EVM</span>
+      </div>
+      <div class="hero-contacts">
+        <a class="hc" href="mailto:manohareduc@gmail.com"><span class="hc-dot"></span>manohareduc@gmail.com</a>
+        <a class="hc" href="tel:2272592148"><span class="hc-dot"></span>227-259-2148</a>
+        <a class="hc" href="#"><span class="hc-dot"></span>Hyattsville, MD</a>
+        <a class="hc" href="https://linkedin.com/in/manoharballipalli" target="_blank"><span class="hc-dot"></span>LinkedIn</a>
+      </div>
+      <div class="hero-cta">
+        <a href="#experience" class="btn btn-primary">View Experience</a>
+        <a href="#contact" class="btn btn-outline">Get In Touch</a>
+      </div>
+    </div>
+    <div class="hero-stats-panel">
+      <div class="hstat"><span class="hstat-num s-amber">$241M</span><div class="hstat-label">Largest Project</div></div>
+      <div class="hstat"><span class="hstat-num s-teal">2.5</span><div class="hstat-label">Years Experience</div></div>
+      <div class="hstat"><span class="hstat-num s-green">3</span><div class="hstat-label">Projects Managed</div></div>
+      <div class="hstat"><span class="hstat-num s-purple">3.65</span><div class="hstat-label">Master's GPA</div></div>
+      <div class="hstat"><span class="hstat-num s-amber">G+40</span><div class="hstat-label">Tallest Structure</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section section-alt">
+  <div class="container">
+    <div class="sec-header">
+      <div class="sec-tag">01 · Who I Am</div>
+      <h2 class="sec-title">Profile</h2>
+      <div class="sec-line"></div>
+    </div>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>Construction Engineering professional with a <strong>decade-long journey</strong> in civil engineering — starting with a Diploma in Civil Engineering (2015), through a B.Tech at VVIT-JNTU Kakinada, and now a <strong>Master's in Construction Engineering Management from The Catholic University of America</strong> (GPA: 3.65 | May 2026).</p>
+        <p>I joined Sree Geetha Constructions in March 2022 as Assistant Project Engineer and was <strong>promoted to Project Engineer within 7 months</strong>. Over 2.5 years, I managed 3 consecutive projects of increasing scale — from a $700K residential build to structural execution of <strong>two 40-story towers within a $241M, 6-tower high-rise development</strong> using MIVAN aluminum formwork technology.</p>
+        <p>Prior to my professional career, I completed <strong>3 government internships</strong> — underground sewer infrastructure (Mangalagiri), affordable housing construction (300 units, ₹200Cr, Hyderabad), and canal widening works (18 miles, 250→450 cusecs, AP Irrigation Dept).</p>
+        <p>Currently on <strong>OPT authorization (STEM eligible, 3-year runway)</strong>, actively seeking Project Engineer, Field Engineer, or Construction Manager roles in the <strong>DC/MD/VA area</strong>. Available immediately.</p>
+        <div class="about-badges">
+          <span class="about-badge ab-1">🏗️ High-Rise Expert</span>
+          <span class="about-badge ab-2">📐 BIM Certified</span>
+          <span class="about-badge ab-3">📅 Primavera P6</span>
+          <span class="about-badge ab-4">💰 Cost Estimating</span>
+          <span class="about-badge ab-5">✅ QA/QC Specialist</span>
+        </div>
+      </div>
+      <div class="about-card">
+        <div class="about-card-title">Core Competencies</div>
+        <div class="comp-item"><span class="comp-icon">◆</span><span>Site Coordination & Multi-Trade Management</span></div>
+        <div class="comp-item"><span class="comp-icon">◆</span><span>QA/QC — Concrete, Reinforcement, Formwork & Finishes</span></div>
+        <div class="comp-item"><span class="comp-icon">◆</span><span>CPM Scheduling — Primavera P6, MS Project, Look-Ahead</span></div>
+        <div class="comp-item"><span class="comp-icon">◆</span><span>RFI & Submittal Management | Drawing Review</span></div>
+        <div class="comp-item"><span class="comp-icon">◆</span><span>Cost Estimating | BOQ | Quantity Takeoff | RSMeans</span></div>
+        <div class="comp-item"><span class="comp-icon">◆</span><span>Earned Value Management | Budget & Cost Control</span></div>
+        <div class="comp-item"><span class="comp-icon">◆</span><span>MIVAN Aluminum Formwork | High-Rise Structural</span></div>
+        <div class="comp-item"><span class="comp-icon">◆</span><span>Team Leadership — Assistant Engineers & Field Crews</span></div>
+        <div class="comp-item"><span class="comp-icon">◆</span><span>Safety Enforcement | Work Permits | Method Statements</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" class="section">
+  <div class="container">
+    <div class="sec-header">
+      <div class="sec-tag">02 · Where I've Worked</div>
+      <h2 class="sec-title">Professional Experience</h2>
+      <div class="sec-line"></div>
+    </div>
+    <div class="exp-company-header">
+      <div>
+        <div class="exp-company-name">Sree Geetha Constructions</div>
+        <div class="exp-location">📍 Vijayawada, Andhra Pradesh, India &nbsp;·&nbsp; March 2022 – July 2024 &nbsp;·&nbsp; Full-time</div>
+      </div>
+      <div class="exp-promo">⬆ Promoted Asst. PE → PE in 7 months</div>
+    </div>
+    <div class="proj-grid">
+      <div class="proj-card pc-1">
+        <div class="pc-header">
+          <div class="pc-num">Project 01 &nbsp;·&nbsp; Mar 2022 – Sep 2022</div>
+          <div class="pc-title">G+3 Residential Building + Terrace</div>
+          <div class="pc-value">$700K</div>
+          <div class="pc-period">Assistant Project Engineer &nbsp;·&nbsp; 7 months</div>
+        </div>
+        <div class="pc-body">
+          <ul class="pc-list">
+            <li>Coordinated structural, electrical, plumbing subcontractors, suppliers, architect & client</li>
+            <li>QA/QC before every concrete pour — reinforcement, formwork, bar spacing, cover blocks</li>
+            <li>Tracked planned vs actual progress, slab cycle timing, floor-by-floor finishing</li>
+            <li>Managed 50+ RFIs, drawing reviews, work permits & inspection documentation</li>
+            <li>Verified BOQ, quantity variations & material procurement schedules</li>
+            <li>Resolved trade disputes; enforced daily safety compliance</li>
+          </ul>
+          <span class="pc-tech">Small GC · Client-Owned Project</span>
+        </div>
+      </div>
+      <div class="proj-card pc-2">
+        <div class="pc-header">
+          <div class="pc-num">Project 02 &nbsp;·&nbsp; Sep 2022 – Nov 2023</div>
+          <div class="pc-title">G+9 Apartment Building</div>
+          <div class="pc-value">₹55 Cr &nbsp;~$6.6M</div>
+          <div class="pc-period">Project Engineer (Promoted) &nbsp;·&nbsp; 14 months</div>
+        </div>
+        <div class="pc-body">
+          <ul class="pc-list">
+            <li>8 units/floor — 1BHK, 2BHK, 3BHK mix · Developer's own project (built-to-sell)</li>
+            <li>Led full lifecycle — earthwork through structural, MEP rough-ins & all finishes</li>
+            <li>Managed bill approvals & attended client/consultant meetings</li>
+            <li>Tracked 50+ RFIs & submittals; maintained QA/QC logs throughout</li>
+            <li>Managed Project 1 closeout simultaneously during transition period</li>
+          </ul>
+          <span class="pc-tech">Developer Project · GC Role</span>
+        </div>
+      </div>
+      <div class="proj-card pc-3">
+        <div class="pc-header">
+          <div class="pc-num">Project 03 &nbsp;·&nbsp; Oct 2023 – Jul 2024</div>
+          <div class="pc-title">6-Tower High-Rise Development</div>
+          <div class="pc-value">$241M Total &nbsp;·&nbsp; ~$60M Scope</div>
+          <div class="pc-period">Project Engineer &nbsp;·&nbsp; MIVAN Formwork &nbsp;·&nbsp; G+40</div>
+        </div>
+        <div class="pc-body">
+          <ul class="pc-list">
+            <li>Assigned 2 of 6 towers — 40 stories each · 12-acre site · MIVAN aluminum formwork</li>
+            <li>Managed 2 towers simultaneously at different construction stages</li>
+            <li>Supervised team of assistant engineers with direct reporting responsibility</li>
+            <li>Controlled labour & RMC billing; concrete QA/QC on all high-rise pours</li>
+            <li>Tracked MIVAN slab cycles & coordinated with GC site team</li>
+          </ul>
+          <span class="pc-tech">Structural Subcontractor · SGC hired by GC</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ACADEMIC PROJECTS -->
+<section id="projects" class="section section-alt">
+  <div class="container">
+    <div class="sec-header">
+      <div class="sec-tag">03 · What I've Built Academically</div>
+      <h2 class="sec-title">Academic Projects</h2>
+      <div class="sec-line"></div>
+    </div>
+    <div class="ap-grid">
+      <div class="ap-card">
+        <div class="ap-band ap-band-amber"></div>
+        <div class="ap-body">
+          <div class="ap-school">CUA · CEE 541 · Dec 2024</div>
+          <div class="ap-title">Construction Home Office — Cost Estimation & CPM Scheduling</div>
+          <div class="ap-sub">$31.45M Estimate · 171-Activity Schedule · RSMeans 2019</div>
+          <div class="ap-desc">Part 1: Full cost estimate for multi-story commercial building covering all CSI divisions. Total: $31,450,052. Part 2: CPM schedule with 171 activities, ES/EF/LS/LF/TF/FF computed for all activities. Critical path identified. Instructor: Kelly W. Wallace.</div>
+          <div class="ap-tags"><span class="ap-tag t-amber">RSMeans</span><span class="ap-tag t-navy">MS Project</span><span class="ap-tag t-teal">CPM</span><span class="ap-tag t-amber">Cost Estimating</span></div>
+        </div>
+      </div>
+      <div class="ap-card">
+        <div class="ap-band ap-band-teal"></div>
+        <div class="ap-body">
+          <div class="ap-school">CUA · CEE 552 · May 2025</div>
+          <div class="ap-title">Field Operations Study — Soil Compaction & Cement Stabilization</div>
+          <div class="ap-sub">Active Site · Hyattsville, MD · CYCLONE Simulation</div>
+          <div class="ap-desc">Two site visits at active construction site. Visit 1: Soil compaction cycles. Visit 2: CAT RM500 cement-soil stabilization achieving 95% Proctor density. CYCLONE simulation models, 25+ field photos, productivity & safety analysis. Instructor: Prof. Gunnar Lucko.</div>
+          <div class="ap-tags"><span class="ap-tag t-teal">CYCLONE</span><span class="ap-tag t-navy">Field Operations</span><span class="ap-tag t-green">Process Simulation</span></div>
+        </div>
+      </div>
+      <div class="ap-card">
+        <div class="ap-band ap-band-green"></div>
+        <div class="ap-body">
+          <div class="ap-school">CUA · CMGT 570 · May 2025</div>
+          <div class="ap-title">Earned Value Management — Conveyor Belt Project</div>
+          <div class="ap-sub">$1,052,944 Budget · MS Project · 4-Quarter EVM Tracking</div>
+          <div class="ap-desc">Full PM lifecycle: WBS, network diagram, Gantt, resource leveling. EVM across 4 quarters: Q1 CPI 1.02 → Q2 cost concern → Q3 10 days ahead → Q4 18 days behind. Final EAC: $1,045,284. Instructor: Roark Redwood.</div>
+          <div class="ap-tags"><span class="ap-tag t-navy">MS Project</span><span class="ap-tag t-green">EVM</span><span class="ap-tag t-amber">WBS</span><span class="ap-tag t-teal">CPI/SPI</span></div>
+        </div>
+      </div>
+      <div class="ap-card">
+        <div class="ap-band ap-band-purple"></div>
+        <div class="ap-body">
+          <div class="ap-school">CUA · CMGT 570 · Spring 2025</div>
+          <div class="ap-title">SimProject — Team Project Management Simulation</div>
+          <div class="ap-sub">2.8% Under Budget · 10/12 Defects · All Tasks 100% Complete</div>
+          <div class="ap-desc">Led 5-member team through 3-run simulation. Run 1: $93,832/23wks. Run 2: $56,748/12wks. Run 3: $48,865 actual vs $50,000 planned — 2.8% under budget, 10 defects vs 12 max. Strategies: resource optimization, worker incentives, quality check meetings.</div>
+          <div class="ap-tags"><span class="ap-tag t-purple">SimProject</span><span class="ap-tag t-amber">Team Leadership</span><span class="ap-tag t-green">Quality Control</span></div>
+        </div>
+      </div>
+      <div class="ap-card">
+        <div class="ap-band ap-band-navy"></div>
+        <div class="ap-body">
+          <div class="ap-school">VVIT–JNTU · Capstone · 2021</div>
+          <div class="ap-title">G+3 Residential Building — Full Design, BIM, Schedule & Estimate</div>
+          <div class="ap-sub">Team Leader (5 members) · ₹1.1 Crore Estimate · 374-Day Schedule</div>
+          <div class="ap-desc">AutoCAD 2020 plans · STAAD Pro V22 (138 nodes, 25 load combos, IS 456-2000) · Revit 2020 full 3D BIM model · Primavera P6 (93 activities, 5 WBS levels) · CPWD cost estimation. Guide: Mr. Y.V. Subba Reddy, M.Tech.</div>
+          <div class="ap-tags"><span class="ap-tag t-amber">AutoCAD</span><span class="ap-tag t-navy">STAAD Pro</span><span class="ap-tag t-teal">Revit BIM</span><span class="ap-tag t-green">Primavera P6</span></div>
+        </div>
+      </div>
+      <div class="ap-card">
+        <div class="ap-band ap-band-red"></div>
+        <div class="ap-body">
+          <div class="ap-school">VVIT–JNTU · Seminar · 2020</div>
+          <div class="ap-title">IoT Home Automation & Plastic Roads Research</div>
+          <div class="ap-sub">Arduino UNO · Smart Sensors · Sustainable Construction</div>
+          <div class="ap-desc">Home Automation: Arduino UNO with PIR, smoke, fire, temperature, gas & LDR sensors — full remote appliance control via Wi-Fi/GSM. Plastic Roads: Recycled plastic mixed with bitumen at 170°C — better wear resistance, zero water absorption, adopted in Netherlands & South Africa.</div>
+          <div class="ap-tags"><span class="ap-tag t-amber">Arduino</span><span class="ap-tag t-teal">IoT</span><span class="ap-tag t-green">Sustainability</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INTERNSHIPS -->
+<section id="internships" class="section">
+  <div class="container">
+    <div class="sec-header">
+      <div class="sec-tag">04 · Government Experience</div>
+      <h2 class="sec-title">Internship Experience</h2>
+      <div class="sec-line"></div>
+    </div>
+    <div class="int-grid">
+      <div class="int-card int-1">
+        <div class="int-icon">🌊</div>
+        <div class="int-org">Govt. of Andhra Pradesh · Irrigation Dept.</div>
+        <div class="int-title">Canal Widening Infrastructure</div>
+        <div class="int-period">Mar 2018 – Jul 2018 · 5 months · Andhra Pradesh</div>
+        <div class="int-budget">₹12 Crore · 18 Miles</div>
+        <ul class="int-list">
+          <li>Canal capacity upgraded 250 → 450 cusecs for irrigation</li>
+          <li>Auto Level surveys — field data & office calculations</li>
+          <li>Studied construction plans, cost estimates & quantities</li>
+          <li>Deepening, shotcrete lining, retaining walls, culverts</li>
+        </ul>
+      </div>
+      <div class="int-card int-2">
+        <div class="int-icon">🏘️</div>
+        <div class="int-org">Build Skills Co. · Govt. of Andhra Pradesh</div>
+        <div class="int-title">Affordable Housing Layout (300 Units)</div>
+        <div class="int-period">Apr 2019 – Aug 2019 · 5 months · Maheswaram, Hyderabad</div>
+        <div class="int-budget">₹200 Crore · 300 Units</div>
+        <ul class="int-list">
+          <li>300 identical 1BHK units for low-income families</li>
+          <li>Inspection across all active construction phases</li>
+          <li>Daily progress documentation & quality observations</li>
+          <li>Foundation of my building construction knowledge</li>
+        </ul>
+      </div>
+      <div class="int-card int-3">
+        <div class="int-icon">🔧</div>
+        <div class="int-org">Govt. of Andhra Pradesh · Municipal Infra.</div>
+        <div class="int-title">Underground Sewer & Water Pipe Systems</div>
+        <div class="int-period">Aug 2021 – Feb 2022 · 6 months · Mangalagiri, AP</div>
+        <div class="int-budget">Rural Development</div>
+        <ul class="int-list">
+          <li>Checked inlet levels, pipe diameters, % slope</li>
+          <li>Manhole covers & field test documentation</li>
+          <li>Excavation, bedding & backfilling observations</li>
+          <li>Coordinated around active road traffic above</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section section-alt">
+  <div class="container">
+    <div class="sec-header">
+      <div class="sec-tag">05 · What I Know</div>
+      <h2 class="sec-title">Skills & Tools</h2>
+      <div class="sec-line"></div>
+    </div>
+    <div class="skills-layout">
+      <div>
+        <div class="skill-col-header sch-amber">🔨 Construction</div>
+        <div class="skill-chips">
+          <span class="chip ch-dark">QA/QC Management</span>
+          <span class="chip ch-dark">Site Coordination</span>
+          <span class="chip ch-dark">RFI Management</span>
+          <span class="chip ch-dark">Submittal Management</span>
+          <span class="chip ch-dark">Subcontractor Coordination</span>
+          <span class="chip ch-dark">MIVAN Formwork</span>
+          <span class="chip ch-dark">High-Rise Construction</span>
+          <span class="chip ch-dark">Safety Enforcement</span>
+          <span class="chip ch-dark">Drawing Review</span>
+          <span class="chip ch-dark">Construction Documentation</span>
+          <span class="chip ch-dark">BOQ Verification</span>
+          <span class="chip ch-dark">Quantity Takeoff</span>
+        </div>
+      </div>
+      <div>
+        <div class="skill-col-header sch-teal">💻 Software</div>
+        <div class="skill-chips">
+          <span class="chip ch-amber">Primavera P6</span>
+          <span class="chip ch-amber">MS Project</span>
+          <span class="chip ch-teal">AutoCAD</span>
+          <span class="chip ch-teal">Autodesk Revit</span>
+          <span class="chip ch-teal">STAAD Pro</span>
+          <span class="chip ch-teal">Bluebeam</span>
+          <span class="chip ch-amber">RSMeans</span>
+          <span class="chip ch-teal">CYCLONE</span>
+          <span class="chip ch-amber">Microsoft Excel</span>
+          <span class="chip ch-teal">SimProject</span>
+        </div>
+      </div>
+      <div>
+        <div class="skill-col-header sch-purple">📋 Management</div>
+        <div class="skill-chips">
+          <span class="chip ch-purple">CPM Scheduling</span>
+          <span class="chip ch-purple">Earned Value Management</span>
+          <span class="chip ch-purple">Cost Estimating</span>
+          <span class="chip ch-purple">Budget Tracking</span>
+          <span class="chip ch-purple">Resource Management</span>
+          <span class="chip ch-purple">Team Leadership</span>
+          <span class="chip ch-purple">Stakeholder Management</span>
+          <span class="chip ch-light">BIM Fundamentals — Coursera</span>
+          <span class="chip ch-green">OPT — STEM Eligible</span>
+          <span class="chip ch-green">EIT — Planned</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education" class="section">
+  <div class="container">
+    <div class="sec-header">
+      <div class="sec-tag">06 · My Academic Journey</div>
+      <h2 class="sec-title">Education</h2>
+      <div class="sec-line"></div>
+    </div>
+    <div class="edu-grid">
+      <div class="edu-card ec-1">
+        <div class="edu-header">
+          <div class="edu-year">2024 – 2026</div>
+          <div class="edu-degree">Master of Science</div>
+          <div class="edu-field">Construction Engineering Management</div>
+          <div class="edu-school">The Catholic University of America<br>Washington, DC</div>
+        </div>
+        <div class="edu-body">
+          <div class="edu-gpa">3.65</div>
+          <div class="edu-gpa-sub">GPA / 4.0</div>
+          <ul class="edu-bullets">
+            <li>CEE 541 — Construction Home Office</li>
+            <li>CEE 552 — Construction Field Operations</li>
+            <li>CMGT 570 — Project Management</li>
+            <li>CMGT 572 — Organizational Theory & Behavior</li>
+            <li>CMGT 573 — Planning & Control of Organizations</li>
+          </ul>
+        </div>
+      </div>
+      <div class="edu-card ec-2">
+        <div class="edu-header">
+          <div class="edu-year">2017 – 2021</div>
+          <div class="edu-degree">B.Tech — Civil Engineering</div>
+          <div class="edu-field">NBA Accredited · NAAC 'A' Grade</div>
+          <div class="edu-school">VVIT — JNTU Kakinada<br>Guntur, Andhra Pradesh, India</div>
+        </div>
+        <div class="edu-body">
+          <ul class="edu-bullets">
+            <li>Capstone Team Leader — 5 members</li>
+            <li>AutoCAD · STAAD Pro V22 · Revit 2020</li>
+            <li>Primavera P6 (93 activities, 374 days)</li>
+            <li>Cost Estimate ₹1.1 Crore — CPWD rates</li>
+            <li>IoT Home Automation seminar</li>
+            <li>Plastic Roads sustainability research</li>
+          </ul>
+        </div>
+      </div>
+      <div class="edu-card ec-3">
+        <div class="edu-header">
+          <div class="edu-year">2015 – 2018</div>
+          <div class="edu-degree">Diploma — Civil Engineering</div>
+          <div class="edu-field">Foundation of a 10-Year Journey</div>
+          <div class="edu-school">State Board of Technical Education<br>Andhra Pradesh, India</div>
+        </div>
+        <div class="edu-body">
+          <ul class="edu-bullets">
+            <li>3-year technical program after 10th grade</li>
+            <li>Structural mechanics & construction materials</li>
+            <li>Engineering drawing & surveying</li>
+            <li>Lateral entry into B.Tech program (2017)</li>
+            <li>Beginning of a decade in civil engineering</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section section-alt">
+  <div class="container">
+    <div class="sec-header">
+      <div class="sec-tag">07 · Let's Connect</div>
+      <h2 class="sec-title">Get In Touch</h2>
+      <div class="sec-line"></div>
+    </div>
+    <div class="contact-grid">
+      <div>
+        <div class="contact-info-title">Let's Work Together</div>
+        <div class="contact-info-sub">I am actively seeking <strong>Project Engineer, Field Engineer, or Construction Manager</strong> roles in the DC/MD/VA area. Available immediately on OPT authorization (STEM eligible, 3-year runway).</div>
+        <div class="contact-items">
+          <a class="ci" href="mailto:manohareduc@gmail.com">
+            <div class="ci-icon ci-amber">📧</div>
+            <div><div class="ci-label">Email</div><div class="ci-value">manohareduc@gmail.com</div></div>
+          </a>
+          <a class="ci" href="tel:2272592148">
+            <div class="ci-icon ci-teal">📞</div>
+            <div><div class="ci-label">Phone</div><div class="ci-value">227-259-2148</div></div>
+          </a>
+          <a class="ci" href="#">
+            <div class="ci-icon ci-green">📍</div>
+            <div><div class="ci-label">Location</div><div class="ci-value">Hyattsville, MD (DC Area)</div></div>
+          </a>
+          <a class="ci" href="https://linkedin.com/in/manoharballipalli" target="_blank">
+            <div class="ci-icon ci-purple">🔗</div>
+            <div><div class="ci-label">LinkedIn</div><div class="ci-value">linkedin.com/in/manoharballipalli</div></div>
+          </a>
+        </div>
+      </div>
+      <div class="open-to-work">
+        <div class="otw-badge"><span class="otw-dot"></span>Open to Work</div>
+        <div class="otw-title">Available Immediately</div>
+        <div class="otw-text">MS in Construction Engineering Management from The Catholic University of America (May 2026). OPT authorized, STEM eligible for 3-year extension. Seeking full-time roles in the DC/MD/VA construction market.</div>
+        <div class="otw-roles">
+          <span class="otw-role">Project Engineer</span>
+          <span class="otw-role">Field Engineer</span>
+          <span class="otw-role">Construction Manager</span>
+          <span class="otw-role">Site Engineer</span>
+          <span class="otw-role">Assistant PM</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-name">MANOHAR <span>BALLIPALLI</span></div>
+  <div class="footer-text">
+    Project Engineer · MS Construction Engineering Management · The Catholic University of America · May 2026<br>
+    <a href="mailto:manohareduc@gmail.com">manohareduc@gmail.com</a> &nbsp;·&nbsp;
+    <a href="https://linkedin.com/in/manoharballipalli" target="_blank">LinkedIn</a> &nbsp;·&nbsp;
+    Hyattsville, MD
+  </div>
+</footer>
+
+</body>
+</html>
